@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Personal Website</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body{
+      background:#f5f7f2;
+      color:#333;
+      overflow-x:hidden;
+    }
+
+    /* Hero Section */
+    .hero{
+      width:100%;
+      min-height:100vh;
+      background:
+        linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.25)),
+        url("me.jpg") center/cover no-repeat;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      position:relative;
+    }
+
+    .hero-content{
+      background:rgba(255,255,255,0.15);
+      backdrop-filter: blur(8px);
+      padding:50px 40px;
+      border-radius:30px;
+      width:90%;
+      max-width:800px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    .title{
+      font-size:5rem;
+      color:#fff7c2;
+      font-weight:900;
+      line-height:1;
+      margin-bottom:20px;
+      text-shadow:0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .subtitle{
+      font-size:1.4rem;
+      color:white;
+      margin-bottom:30px;
+      line-height:1.8;
+    }
+
+    /* Profile */
+    .profile-box{
+      margin-top:20px;
+    }
+
+    .profile-img{
+      width:180px;
+      height:180px;
+      border-radius:25px;
+      object-fit:cover;
+      border:6px solid white;
+      box-shadow:0 5px 20px rgba(0,0,0,0.25);
+    }
+
+    /* Buttons */
+    .buttons{
+      margin-top:35px;
+      display:flex;
+      gap:20px;
+      justify-content:center;
+      flex-wrap:wrap;
+    }
+
+    .btn{
+      padding:16px 32px;
+      border-radius:999px;
+      text-decoration:none;
+      font-size:1.1rem;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn-primary{
+      background:#fff7c2;
+      color:#333;
+    }
+
+    .btn-primary:hover{
+      background:white;
+      transform:translateY(-3px);
+    }
+
+    .btn-secondary{
+      background:white;
+      color:#333;
+    }
+
+    .btn-secondary:hover{
+      transform:translateY(-3px);
+    }
+
+    /* About */
+    .about{
+      padding:80px 10%;
+      text-align:center;
+      background:white;
+    }
+
+    .about h2{
+      font-size:3rem;
+      margin-bottom:20px;
+      color:#444;
+    }
+
+    .about p{
+      max-width:800px;
+      margin:auto;
+      font-size:1.2rem;
+      line-height:2;
+      color:#666;
+    }
+
+    footer{
+      text-align:center;
+      padding:30px;
+      background:#eef2e5;
+      color:#666;
+    }
+
+    /* 手機版 */
+    @media(max-width:768px){
+
+      .title{
+        font-size:3rem;
+      }
+
+      .subtitle{
+        font-size:1rem;
+      }
+
+      .hero-content{
+        padding:35px 25px;
+      }
+
+      .profile-img{
+        width:140px;
+        height:140px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Hero -->
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h1 class="title">My Portfolio</h1>
+
+      <p class="subtitle">
+        歡迎來到我的個人網站<br>
+        這裡展示我的作品與個人介紹
+      </p>
+
+      <div class="profile-box">
+        <img src="me.jpg" alt="我的照片" class="profile-img">
+      </div>
+
+      <div class="buttons">
+        <a href="work.pdf" class="btn btn-primary" target="_blank">
+          查看我的作品集
+        </a>
+
+        <a href="#about" class="btn btn-secondary">
+          關於我
+        </a>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+      你好！我是網站設計、創作與作品展示愛好者。<br>
+      這個頁面使用簡約的一頁式風格設計，
+      可以放置你的個人照片與 PDF 作品集。
+      <br><br>
+      你可以自由修改文字、背景圖片與顏色，
+      打造成自己的個人品牌頁面。
+    </p>
+
+  </section>
+
+  <footer>
+    © 2026 My Personal Website
+  </footer>
+
+</body>
+</html>
